@@ -2,7 +2,7 @@
 
 An original, fiction-only 1998 surveillance-room investigation. Six illustrated feeds, a paper trail, and a stuck relay tell one continuous story about a decommissioned station's final night. There are no live cameras, real people, real locations, or random jumpscares.
 
-**Planned live demo:** https://astafofo.github.io/dead-air/
+**Live demo:** https://astafofo.github.io/dead-air/
 
 ## Features
 
