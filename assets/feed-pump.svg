@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205">
+  <defs><linearGradient id="room" x2="0" y2="1"><stop stop-color="#535d4d"/><stop offset="1" stop-color="#202720"/></linearGradient><pattern id="grate" width="9" height="9" patternUnits="userSpaceOnUse"><path d="M0 9L9 0" stroke="#c1b98e" opacity=".2"/></pattern></defs>
+  <rect width="360" height="205" fill="url(#room)"/><path d="M0 157h360v48H0z" fill="#191f1b"/><path d="M43 32v124m23-124v124m245-124v124" stroke="#8e8d70" stroke-width="4"/>
+  <rect x="104" y="60" width="68" height="94" rx="7" fill="#343d35" stroke="#9c9b76" stroke-width="4"/><circle cx="138" cy="103" r="23" fill="#20271f" stroke="#a29c70" stroke-width="5"/><path d="M138 103l13-14" stroke="#d5aa62" stroke-width="3"/><circle cx="138" cy="103" r="4" fill="#d5aa62"/>
+  <path d="M174 80h81v14h-81zm0 38h81v14h-81zm-30-63V35h111v15" fill="none" stroke="#8a927a" stroke-width="8"/>
+  <rect x="275" y="40" width="42" height="61" fill="#30382f" stroke="#8b8b6a" stroke-width="3"/><circle cx="296" cy="61" r="8" fill="#a4804e"/><path d="M286 85h20" stroke="#9c9a7a" stroke-width="3"/>
+  <path d="M0 174h360" stroke="#777b62" stroke-width="3"/><path d="M6 167h348v38H6z" fill="url(#grate)"/>
+</svg>

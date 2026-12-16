@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#151a16">
+  <meta name="description" content="Dead Air: a fictional 1998 surveillance-room investigation. Tune the feeds. Find the signal.">
+  <title>DEAD AIR // Night Desk 06</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/terminal.css">
+  <link rel="stylesheet" href="css/accessibility.css">
+  <script src="js/investigation.js" defer></script>
+</head>
+<body>
+  <div class="crt" id="crt">
+    <header class="masthead">
+      <a class="wordmark" href="#" aria-label="Dead Air night desk"><span class="brand-light"></span> NIGHT DESK <b>06</b></a>
+      <div class="header-meta"><span>BLACKWATER RELAY STATION</span><span class="sep">/</span><span>OCT 14, 1998</span></div>
+      <div class="header-actions">
+        <button id="audio-toggle" class="utility" type="button" aria-pressed="false">♪ <span>AMBIENCE OFF</span></button>
+        <button id="flash-toggle" class="utility" type="button" aria-pressed="false">◉ <span>LOW FLASH</span></button>
+      </div>
+    </header>
+    <main>
+      <section class="console-title">
+        <div><p class="kicker">INCOMING LINE // <span id="line-id">00-000</span></p><h1>DEAD AIR<span class="cursor">_</span></h1></div>
+        <div class="date-block"><span class="amber">NIGHT SHIFT</span><strong id="clock">03:17:00</strong><small>LOCAL TIME · FICTIONAL SIMULATION</small></div>
+      </section>
+      <section class="desk-grid">
+        <div class="main-column">
+          <div class="section-bar"><span>◆ LIVE MONITOR // 6 FEEDS</span><span id="link-state" class="online">● SIGNAL PRESENT</span></div>
+          <div class="feed-grid" id="feed-grid">
+            <button type="button" class="feed selected" data-feed="switchboard" aria-pressed="true"><img src="assets/feed-switchboard.svg" alt=""><span class="feed-tag"><b>01</b> SWITCHBOARD <i>SYNC</i></span><span class="anomaly-mark" aria-hidden="true">!</span></button>
+            <button type="button" class="feed" data-feed="pump" aria-pressed="false"><img src="assets/feed-pump.svg" alt=""><span class="feed-tag"><b>02</b> PUMP ROOM <i>LIVE</i></span><span class="anomaly-mark" aria-hidden="true">!</span></button>
+            <button type="button" class="feed" data-feed="stairwell" aria-pressed="false"><img src="assets/feed-stairwell.svg" alt=""><span class="feed-tag"><b>03</b> EAST STAIR <i>LIVE</i></span><span class="anomaly-mark" aria-hidden="true">!</span></button>
+            <button type="button" class="feed" data-feed="records" aria-pressed="false"><img src="assets/feed-records.svg" alt=""><span class="feed-tag"><b>04</b> TAPE ROOM <i>REC</i></span><span class="anomaly-mark" aria-hidden="true">!</span></button>
+            <button type="button" class="feed" data-feed="relay" aria-pressed="false"><img src="assets/feed-relay.svg" alt=""><span class="feed-tag"><b>05</b> RELAY BAY <i>LIVE</i></span><span class="anomaly-mark" aria-hidden="true">!</span></button>
+            <button type="button" class="feed" data-feed="gate" aria-pressed="false"><img src="assets/feed-gate.svg" alt=""><span class="feed-tag"><b>06</b> NORTH GATE <i>LIVE</i></span><span class="anomaly-mark" aria-hidden="true">!</span></button>
+          </div>
+          <div class="selected-feed-bar"><div><span class="live-dot"></span><strong id="selected-feed-name">01 / SWITCHBOARD</strong><span id="feed-condition">INPUT LOCKED · 03:17:00</span></div><span id="observed-count">OBSERVED 0/6</span></div>
+          <section class="inspection">
+            <div class="section-bar"><span>⌕ SIGNAL ANALYSIS</span><span id="analysis-count">NO TRACE LOGGED</span></div>
+            <div class="analysis-content">
+              <p id="feed-description">A bank of empty sockets. One green lamp holds steady, though the board has no incoming line.</p>
+              <div id="anomaly-copy" class="anomaly-copy" hidden></div>
+              <div class="analysis-actions">
+                <button class="terminal-button" type="button" id="inspect-button">[ INSPECT SELECTED FEED ]</button>
+                <button class="terminal-button secondary" type="button" id="document-button">[ OPEN SHIFT DOCUMENTS ]</button>
+              </div>
+              <p id="action-feedback" class="feedback" aria-live="polite">The desk recorder is waiting for an observation.</p>
+            </div>
+          </section>
+        </div>
+        <aside class="right-column">
+          <section class="status-panel">
+            <div class="section-bar"><span>▣ EQUIPMENT STATUS</span><span class="amber">PERSISTENT</span></div>
+            <dl class="status-list">
+              <div><dt>RELAY CYCLE</dt><dd id="relay-status">HELD / 03:17</dd></div>
+              <div><dt>RECORDER</dt><dd id="recorder-status">STANDBY</dd></div>
+              <div><dt>LINE NOISE</dt><dd id="noise-status">-42 dB</dd></div>
+              <div><dt>SHIFT LOG</dt><dd id="save-status">LOCAL SAVE READY</dd></div>
+            </dl>
+          </section>
+          <section class="evidence-panel">
+            <div class="section-bar"><span>▤ EVIDENCE INDEX</span><span id="evidence-count">0 / 5</span></div>
+            <ul id="evidence-list" class="evidence-list"><li class="empty-evidence">No evidence recorded.</li></ul>
+          </section>
+          <section class="journal-panel">
+            <div class="section-bar"><span>▧ OPERATOR LOG</span><span>READ ONLY</span></div>
+            <ol id="journal" class="journal">
+              <li><time>03:17:00</time><span>Night desk online. All six feeds present.</span></li>
+              <li><time>03:17:04</time><span>A signal repeats beneath the carrier tone.</span></li>
+            </ol>
+          </section>
+          <section class="ending-panel">
+            <div class="section-bar"><span>▰ CASE DISPOSITION</span><span id="case-state">OPEN</span></div>
+            <p id="ending-hint">Read the line, compare the room, then choose what the desk should do.</p>
+            <div class="ending-actions" id="ending-actions"></div>
+          </section>
+          <button type="button" id="restart" class="restart">↻ RESTART INVESTIGATION</button>
+        </aside>
+      </section>
+    </main>
+    <div id="document-dialog" class="dialog-backdrop" hidden>
+      <section class="document-window" role="dialog" aria-modal="true" aria-labelledby="document-title">
+        <div class="document-head"><span>SHIFT FILES // CABINET 06</span><button id="close-documents" type="button" aria-label="Close documents">×</button></div>
+        <h2 id="document-title">Station papers</h2>
+        <div id="documents-copy" class="document-copy"></div>
+        <div class="document-actions" id="document-actions"></div>
+      </section>
+    </div>
+    <div class="bottomline"><span>SIMULATED SIGNAL // NO LIVE CAMERAS OR REAL LOCATIONS</span><span>DESK 06 · <span id="save-indicator">UNSAVED CHANGES</span></span></div>
+  </div>
+</body>
+</html>

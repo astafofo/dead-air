@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 205">
+  <defs><linearGradient id="stair" x2="1" y2="1"><stop stop-color="#5a5a47"/><stop offset="1" stop-color="#1a211b"/></linearGradient></defs>
+  <rect width="360" height="205" fill="url(#stair)"/><path d="M31 19h275v164H31z" fill="#252c26" stroke="#8d8a6c" stroke-width="4"/>
+  <path d="M53 164h70v-16h37v-18h37v-18h37V94h35V78h21" fill="none" stroke="#aaa17a" stroke-width="7" stroke-linejoin="miter"/>
+  <path d="M57 31h63v104H57z" fill="#343b31" stroke="#7d8065" stroke-width="3"/><path d="M70 45h38v73H70z" fill="#1c2520"/><path d="M92 80h14" stroke="#c09a5e" stroke-width="3"/>
+  <path d="M153 48h113v29H153z" fill="#343a30" stroke="#787e65" stroke-width="3"/><path d="M164 60h87" stroke="#9c9c7e" stroke-width="2"/>
+  <circle cx="293" cy="45" r="7" fill="#b59659"/><path d="M293 52v26m-8-7h16" stroke="#b2a57d" stroke-width="3"/>
+  <path d="M26 184h310" stroke="#a29a73" stroke-width="4"/>
+</svg>
